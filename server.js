@@ -11,10 +11,10 @@ const app = express();
 app.use(express.json());
 
 app.get(
-  "/status",
+  "/",
 
   (req, res) => {
-    res.send("App is live");
+    res.send("Sillsphere API is running...");
   },
 );
 
