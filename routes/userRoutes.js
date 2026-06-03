@@ -18,3 +18,4 @@ router.get(
 );
 
 module.exports = router;
+//exporting the router to be used in other files, such as app.js
